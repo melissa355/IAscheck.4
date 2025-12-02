@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      🎬 <span>Movie Explorer</span>
+    </div>
+
+    <button id="themeToggle" class="btn-secondary" aria-pressed="false">
+      Mode : <span id="themeLabel">Clair</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="control-group">
+        <label for="searchInput">Rechercher un film</label>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Tape le titre du film..."
+        />
+      </div>
+
+      <div class="control-group">
+        <label for="genreSelect">Filtrer par genre</label>
+        <select id="genreSelect">
+          <option value="all">Tous les genres</option>
+          <option value="Action">Action</option>
+          <option value="Science-Fiction">Science-Fiction</option>
+          <option value="Drame">Drame</option>
+          <option value="Comédie">Comédie</option>
+          <option value="Animation">Animation</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="layout">
+      <section class="movies-section">
+        <h2>Tous les films</h2>
+        <div id="moviesGrid" class="movies-grid">
+          <!-- Les cartes films seront injectées en JS -->
+        </div>
+        <p id="noResults" class="no-results hidden">
+          Aucun film ne correspond à ta recherche.
+        </p>
+      </section>
+
+      <aside class="favorites-section">
+        <h2>Mes favoris</h2>
+        <ul id="favoritesList" class="favorites-list">
+          <!-- Favoris injectés en JS -->
+        </ul>
+        <button id="clearFavorites" class="btn-secondary">
+          Vider les favoris
+        </button>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Mini-projet Movie Explorer — créé avec ❤️ et JavaScript
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
